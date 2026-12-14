@@ -98,7 +98,6 @@ nav ul a.active::after { content: ''; position: absolute; bottom: -6px; left: 0;
 
 /* ── SECTION LABEL & H2 ── */
 .section-label { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sky); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.8rem; }
-.section-label::after { content: ''; display: block; width: 30px; height: 1px; background: var(--sky); }
 h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 300; color: var(--white); line-height: 1.15; margin-bottom: 1rem; }
 
 /* ── CTA BAND ── */
