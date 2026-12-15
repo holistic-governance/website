@@ -45,25 +45,6 @@
       min-height: auto; padding: 11rem 4rem 6rem;
       position: relative; overflow: hidden;
     }
-    .hero::before {
-      content: ''; position: absolute; inset: 0;
-      background:
-        radial-gradient(ellipse 50% 60% at 75% 45%, rgba(56,189,248,0.08) 0%, transparent 70%),
-        radial-gradient(ellipse 40% 50% at 20% 80%, rgba(56,189,248,0.04) 0%, transparent 60%);
-    }
-    /* Animated grid pattern */
-    .hero-grid {
-      display: block; position: absolute; inset: 0; opacity: 0.04;
-      background-image:
-        linear-gradient(rgba(56,189,248,0.3) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(56,189,248,0.3) 1px, transparent 1px);
-      background-size: 60px 60px;
-      animation: gridShift 20s linear infinite;
-    }
-    @keyframes gridShift {
-      0% { transform: translate(0, 0); }
-      100% { transform: translate(60px, 60px); }
-    }
     .hero-content { position: relative; max-width: 780px; }
     .hero-eyebrow { font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--sky); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem; }
     .hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.3rem, 4.4vw, 4rem); font-weight: 300; line-height: 1.08; color: var(--white); margin-bottom: 1.5rem; }
@@ -100,6 +81,7 @@
 
     /* ── SERVICES ── */
     #services { padding: 6rem 4rem; background: var(--navy); }
+    #services h2 { margin-bottom: 3rem; }
     .section-intro { color: rgba(241,245,249,0.75); font-size: 1.05rem; line-height: 1.9; margin-bottom: 4rem; }
     .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 2px; }
     .service-card {
@@ -158,6 +140,13 @@
     .client-card svg { width: 32px; height: 32px; color: var(--sky); margin-bottom: 1.2rem; opacity: 0.7; transition: opacity 0.3s; }
     .client-card:hover svg { opacity: 1; }
     .client-card p { font-size: 0.88rem; color: var(--white); line-height: 1.5; }
+
+    /* ── MEET NAOMI ── */
+    #meet { background: var(--navy); padding: 5rem 4rem; display: flex; gap: 3rem; align-items: center; border-top: 1px solid var(--border); }
+    .meet-photo { width: 180px; height: auto; border-radius: 2px; flex-shrink: 0; }
+    .meet-text { max-width: 680px; }
+    .meet-text p { color: rgba(241,245,249,0.85); font-size: 1.05rem; line-height: 1.85; margin-bottom: 1rem; }
+    @media (max-width: 900px) { #meet { flex-direction: column; align-items: flex-start; padding: 4rem 1.5rem; } .meet-photo { width: 140px; } }
 
     /* ── CLIENT QUOTES ── */
     .quote-strip {
@@ -342,7 +331,6 @@
 </nav>
 
 <section class="hero" id="home">
-  <div class="hero-grid"></div>
   <div class="hero-content">
     <div class="hero-eyebrow">Clinical and corporate governance</div>
     <h1>Navigate governance, risk, and technology with clarity and confidence.</h1>
@@ -355,33 +343,72 @@
   </div>
 </section>
 
+<section id="meet" class="fade-in">
+  <img src="headshotimage.png" alt="Naomi Alefelder" width="343" height="397" class="meet-photo">
+  <div class="meet-text">
+    <p>I'm Naomi Alefelder, a registered nurse, lead auditor and board director. I have spent over a decade in senior leadership across aged care, hospitals, day surgery, disability and community health.</p>
+    <p>I started Holistic Governance to bring that experience to the people who carry governance every day: boards, executives, quality and risk teams and clinical leaders.</p>
+    <a class="service-link" href="about.html" style="text-decoration:none;">More about Naomi &rarr;</a>
+  </div>
+</section>
+
+<!-- CLIENT QUOTES -->
+<div class="quote-strip fade-in">
+  <div class="quote-strip-inner">
+    <div class="section-label">What Clients Say</div>
+    <h2>Trusted by</h2>
+    <div class="quote-grid">
+      <figure class="quote-card" style="margin:0;">
+        <blockquote>We would absolutely recommend Naomi and Holistic Governance to others &mdash; such a positive experience. The thought of doing this work ourselves was overwhelming, but Naomi completed the project on time, and with great communication throughout.</blockquote>
+        <figcaption class="quote-cite">
+          <img class="quote-avatar" src="sarah-yeates.png" alt="Sarah Yeates" width="177" height="265">
+          <span>
+            <span class="quote-name">Sarah Yeates</span>
+            <span class="quote-role">CEO, Caladenia Dementia Care</span>
+          </span>
+        </figcaption>
+      </figure>
+      <figure class="quote-card" style="margin:0;">
+        <blockquote>Naomi combines deep clinical knowledge with a clear, pragmatic understanding of governance and compliance, and consistently delivers advice we can act on with confidence.</blockquote>
+        <figcaption class="quote-cite">
+          <img class="quote-avatar" src="peter-nesveda.png?v=3" alt="Peter Nesveda" width="480" height="480" style="object-position: center;">
+          <span>
+            <span class="quote-name">Peter Nesveda</span>
+            <span class="quote-role">CEO, Corporate Affairs &amp; International Investor Relations, Intuitive Pty Ltd</span>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+    <a class="quote-more" href="about.html#testimonials">Read more client stories &rarr;</a>
+  </div>
+</div>
+
 <section id="services" class="fade-in">
   <div class="section-label">Our Focus</div>
-  <h2>Why Choose Us</h2>
-  <p class="section-intro">We deliver end-to-end governance and data solutions that align with your strategic objectives, regulatory environment, and operational reality.</p>
+  <h2>What We Do</h2>
   <div class="services-grid">
     <a href="healthcare.html#consultancy" class="service-card">
       <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
       <h3>Governance & Assurance</h3>
-      <p>Strengthen board oversight, accountability, and assurance visibility.</p>
+      <p>Board assurance reviews that test whether what your board is told matches what is happening in practice.</p>
       <span class="service-link">Explore consultancy &amp; advisory &rarr;</span>
     </a>
     <a href="healthcare.html#audits" class="service-card">
       <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
       <h3>Risk & Compliance</h3>
-      <p>Achieve regulatory readiness and embed sustainable compliance systems.</p>
+      <p>Audits and gap analyses against the NSQHS Standards and the Strengthened Aged Care Quality Standards, and support through reassessment.</p>
       <span class="service-link">See audits &amp; compliance readiness &rarr;</span>
     </a>
     <a href="reporting-dashboards.html" class="service-card">
       <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 4-8"/></svg>
       <h3>Data & Intelligence</h3>
-      <p>Turn fragmented data into board-level insight and decision confidence.</p>
+      <p>Power BI dashboards that bring incident, quality, risk and workforce data into one report your leaders can act on.</p>
       <span class="service-link">Explore custom Power BI dashboards &rarr;</span>
     </a>
     <a href="ai-technology.html" class="service-card">
       <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
       <h3>Technology & AI</h3>
-      <p>Govern digital transformation and AI adoption with risk-informed frameworks.</p>
+      <p>AI governance, vendor assessment and AI training, so new tools are checked before they reach your staff or residents.</p>
       <span class="service-link">Explore AI &amp; technology governance &rarr;</span>
     </a>
   </div>
@@ -425,36 +452,6 @@
   </div>
 </section>
 
-<!-- CLIENT QUOTES -->
-<div class="quote-strip fade-in">
-  <div class="quote-strip-inner">
-    <div class="section-label">What Clients Say</div>
-    <h2>Trusted by</h2>
-    <div class="quote-grid">
-      <figure class="quote-card" style="margin:0;">
-        <blockquote>We would absolutely recommend Naomi and Holistic Governance to others &mdash; such a positive experience. The thought of doing this work ourselves was overwhelming, but Naomi completed the project on time, and with great communication throughout.</blockquote>
-        <figcaption class="quote-cite">
-          <img class="quote-avatar" src="sarah-yeates.png" alt="Sarah Yeates" width="177" height="265">
-          <span>
-            <span class="quote-name">Sarah Yeates</span>
-            <span class="quote-role">CEO, Caladenia Dementia Care</span>
-          </span>
-        </figcaption>
-      </figure>
-      <figure class="quote-card" style="margin:0;">
-        <blockquote>Naomi combines deep clinical knowledge with a clear, pragmatic understanding of governance and compliance, and consistently delivers advice we can act on with confidence.</blockquote>
-        <figcaption class="quote-cite">
-          <img class="quote-avatar" src="peter-nesveda.png?v=3" alt="Peter Nesveda" width="480" height="480" style="object-position: center;">
-          <span>
-            <span class="quote-name">Peter Nesveda</span>
-            <span class="quote-role">CEO, Corporate Affairs &amp; International Investor Relations, Intuitive Pty Ltd</span>
-          </span>
-        </figcaption>
-      </figure>
-    </div>
-    <a class="quote-more" href="about.html#testimonials">Read more client stories &rarr;</a>
-  </div>
-</div>
 
 <!-- COMING 2027: HG INTEL (light band) + THE ASSURANCE BRIEFING -->
 <style>
@@ -528,7 +525,7 @@
 </section>
 
 <div class="cta-band">
-  <h2>Bring clarity and assurance to your clinical and corporate governance</h2>
+  <h2>Planning an audit, a review or a new board report? Let's talk.</h2>
   <div class="contact-wrapper">
     <button class="btn-dark" onclick="this.nextElementSibling.classList.toggle('open')">Get in Touch</button>
     <div class="contact-popup">
@@ -552,7 +549,7 @@
   <div class="footer-inner">
     <div class="footer-brand">
       <a href="/" class="footer-logo" style="text-decoration:none;"><img src="logo-hg-trimmed.png" alt="Holistic Governance" width="351" height="524"><span class="logo-name">Holistic <span>Governance</span></span></a>
-      <p class="footer-tagline">Improving clarity and confidence in governance through knowledge, data, and technology.</p>
+      <p class="footer-tagline">Governance, audit and reporting support for health care and other regulated organisations.</p>
     </div>
     <div class="footer-col">
       <h4>Navigate</h4>
