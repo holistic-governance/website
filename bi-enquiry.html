@@ -43,6 +43,7 @@
   .logo-name span { color: var(--sky); }
   .back-link { margin-left: auto; font-size: 13px; color: var(--muted); text-decoration: none; }
   .back-link:hover { color: var(--sky); }
+  @media (max-width: 480px) { .site-header { flex-wrap: wrap; } .logo-name { white-space: nowrap; } .back-link { margin-left: 0; width: 100%; } }
 
   /* Hero */
   .hero { margin-bottom: 40px; }
@@ -424,9 +425,27 @@
   });
 </script>
 
-<footer style="background:#070d1a;padding:3rem 4rem;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(56,189,248,0.15);">
-  <div style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:#f1f5f9;">Holistic <span style="color:#38bdf8;">Governance</span></div>
-  <p style="font-size:0.78rem;color:#64748b;">© 2026 Holistic Governance Pty Ltd · ABN 52 698 725 558</p>
+<style>
+  .tool-footer { position:relative; z-index:1; background:#070d1a; padding:2.5rem 4rem; border-top:1px solid rgba(56,189,248,0.15); display:flex; align-items:center; justify-content:space-between; gap:1.5rem; flex-wrap:wrap; font-family:'DM Sans',sans-serif; }
+  .tool-footer .tf-brand { font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:#f1f5f9; text-decoration:none; }
+  .tool-footer .tf-brand span { color:#38bdf8; }
+  .tool-footer .tf-links { display:flex; flex-wrap:wrap; gap:0.4rem 1.4rem; list-style:none; margin:0; padding:0; }
+  .tool-footer .tf-links a { font-size:0.82rem; color:#94a3b8; text-decoration:none; }
+  .tool-footer .tf-links a:hover { color:#38bdf8; }
+  .tool-footer .tf-copy { width:100%; font-size:0.78rem; color:#64748b; margin:0; }
+  @media (max-width:700px) { .tool-footer { padding:2rem 1.5rem; flex-direction:column; align-items:flex-start; } }
+</style>
+<footer class="tool-footer">
+  <a href="/" class="tf-brand">Holistic <span>Governance</span></a>
+  <ul class="tf-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="healthcare.html">Solutions</a></li>
+    <li><a href="mailto:info@hg-au.com">info@hg-au.com</a></li>
+    <li><a href="https://www.linkedin.com/company/hg-au/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://www.instagram.com/holisticgovernance/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="privacy.html">Privacy Policy</a></li>
+  </ul>
+  <p class="tf-copy">&copy; 2026 Holistic Governance Pty Ltd · ABN 52 698 725 558. All rights reserved.</p>
 </footer>
 </body>
 </html>
