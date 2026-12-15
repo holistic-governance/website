@@ -146,7 +146,7 @@
       background: var(--navy-mid); padding: 6rem 4rem;
       border-bottom: 1px solid var(--border);
     }
-    .quote-strip-inner { max-width: 1100px; }
+    .quote-strip-inner { max-width: none; }
     .quote-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.5rem; }
     .quote-card {
       display: flex; flex-direction: column; padding: 2.2rem;
@@ -169,7 +169,7 @@
     .quote-more:hover { text-decoration: underline; }
 
     @media (max-width: 900px) {
-      .hero { min-height: auto; padding: 8rem 1.5rem 4rem; }
+      .hero { min-height: auto; padding: 10rem 1.5rem 2rem; }
       .hero-actions { flex-direction: column; gap: 1rem; }
       .hero-actions .btn-primary,
       .hero-actions .btn-ghost { width: 100%; text-align: center; justify-content: center; }
@@ -177,6 +177,7 @@
       .quote-grid { grid-template-columns: 1fr; }
       .hero, #services, #impact, #clients, #collaborate { padding-left: 1.5rem; padding-right: 1.5rem; }
       #services, #impact, #clients, #collaborate { padding-top: 5rem; padding-bottom: 3rem; }
+      #services { padding-top: 3rem; }
       .services-grid, .impact-grid { grid-template-columns: 1fr; }
       .clients-grid { grid-template-columns: repeat(2, 1fr); }
       .credentials-bar { padding: 3rem 1.5rem; }
@@ -237,7 +238,7 @@
       "@type": "OfferCatalog",
       "name": "Governance, Assurance & Board Reporting Services",
       "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Board reporting and board assurance for aged care providers", "serviceType": "Board Reporting and Board Assurance Consultancy", "url": "https://hg-au.com/aged-care-board-reporting.html", "areaServed": [ { "@type": "Country", "name": "Australia" }, { "@type": "Country", "name": "New Zealand" } ] } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Board reporting and board assurance for health care providers", "serviceType": "Board Reporting and Board Assurance Consultancy", "url": "https://hg-au.com/aged-care-board-reporting.html", "areaServed": [ { "@type": "Country", "name": "Australia" }, { "@type": "Country", "name": "New Zealand" } ] } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Clinical governance framework design and review", "serviceType": "Clinical Governance Consultancy", "url": "https://hg-au.com/healthcare.html", "areaServed": [ { "@type": "Country", "name": "Australia" }, { "@type": "Country", "name": "New Zealand" } ] } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aged care governance, compliance and quality standards audits", "serviceType": "Aged Care Governance Consultancy", "url": "https://hg-au.com/healthcare.html", "areaServed": [ { "@type": "Country", "name": "Australia" }, { "@type": "Country", "name": "New Zealand" } ] } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Power BI board reporting dashboards", "serviceType": "Board Reporting Dashboards", "url": "https://hg-au.com/reporting-dashboards.html", "areaServed": [ { "@type": "Country", "name": "Australia" }, { "@type": "Country", "name": "New Zealand" } ] } },
