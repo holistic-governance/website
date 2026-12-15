@@ -45,30 +45,9 @@
       min-height: auto; padding: 11rem 4rem 6rem;
       position: relative; overflow: hidden;
     }
-    .hero::before {
-      content: ''; position: absolute; inset: 0;
-      background:
-        radial-gradient(ellipse 50% 60% at 75% 45%, rgba(56,189,248,0.08) 0%, transparent 70%),
-        radial-gradient(ellipse 40% 50% at 20% 80%, rgba(56,189,248,0.04) 0%, transparent 60%);
-    }
-    /* Animated grid pattern */
-    .hero-grid {
-      display: block; position: absolute; inset: 0; opacity: 0.04;
-      background-image:
-        linear-gradient(rgba(56,189,248,0.3) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(56,189,248,0.3) 1px, transparent 1px);
-      background-size: 60px 60px;
-      animation: gridShift 20s linear infinite;
-    }
-    @keyframes gridShift {
-      0% { transform: translate(0, 0); }
-      100% { transform: translate(60px, 60px); }
-    }
     .hero-content { position: relative; max-width: 780px; }
     .hero-eyebrow { font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--sky); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem; }
-    .hero-eyebrow::before { content: ''; display: block; width: 50px; height: 1px; background: var(--sky); }
-    .hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.8rem, 5.5vw, 5rem); font-weight: 300; line-height: 1.08; color: var(--white); margin-bottom: 1.5rem; }
-    h1 em { font-style: italic; color: var(--sky-light); }
+    .hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.3rem, 4.4vw, 4rem); font-weight: 300; line-height: 1.08; color: var(--white); margin-bottom: 1.5rem; }
     .hero-tagline { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.5rem; color: var(--sky-light); letter-spacing: 0.03em; margin-bottom: 1.5rem; }
     .hero-sub { font-size: 1.1rem; line-height: 1.85; color: rgba(241,245,249,0.85); max-width: 780px; margin-bottom: 3rem; }
     .hero-actions { display: flex; gap: 1.5rem; align-items: center; }
@@ -102,6 +81,7 @@
 
     /* ── SERVICES ── */
     #services { padding: 6rem 4rem; background: var(--navy); }
+    #services h2 { margin-bottom: 3rem; }
     .section-intro { color: rgba(241,245,249,0.75); font-size: 1.05rem; line-height: 1.9; margin-bottom: 4rem; }
     .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 2px; }
     .service-card {
@@ -117,7 +97,6 @@
     .service-card p { color: rgba(241,245,249,0.8); font-size: 0.92rem; line-height: 1.85; }
     a.service-card { display: block; text-decoration: none; color: inherit; }
     .service-link { display: inline-block; margin-top: 1.2rem; color: var(--sky); font-size: 0.82rem; font-weight: 500; letter-spacing: 0.02em; }
-    .service-num { position: absolute; top: 2rem; right: 2.5rem; font-family: 'Cormorant Garamond', serif; font-size: 4.5rem; font-weight: 300; color: var(--border); line-height: 1; }
 
     /* ── PROVEN IMPACT ── */
     #impact { background: var(--navy-mid); padding: 8rem 4rem; }
@@ -345,12 +324,11 @@
 </nav>
 
 <section class="hero" id="home">
-  <div class="hero-grid"></div>
   <div class="hero-content">
-    <div class="hero-eyebrow">Governance, Risk & Data Intelligence</div>
-    <h1>Navigate governance, risk, and technology with <em>clarity</em> and confidence.</h1>
+    <div class="hero-eyebrow">Clinical and corporate governance</div>
+    <h1>Navigate governance, risk, and technology with clarity and confidence.</h1>
     <p class="hero-tagline">Assurance over Assumptions</p>
-    <p class="hero-sub">Supporting healthcare and regulated organisations to strengthen governance, assurance, and decision-making in complex environments.</p>
+    <p class="hero-sub">Holistic Governance is an Australian clinical and corporate governance consultancy. We work with boards, executives, quality and risk teams and clinical leaders across health, aged care and disability services to test assurance, prepare for audit against the NSQHS Standards, the Strengthened Aged Care Quality Standards and the NDIS Practice Standards, govern AI and cybersecurity risk, and build systems and reporting that hold up.</p>
     <div class="hero-actions">
       <a href="proposal-enquiry.html" class="btn-primary">Request a Proposal</a>
       <a href="healthcare.html" class="btn-ghost">Explore Our Solutions →</a>
@@ -360,40 +338,34 @@
 
 <section id="services" class="fade-in">
   <div class="section-label">Our Focus</div>
-  <h2>Why Choose Us</h2>
-  <p class="section-intro">We deliver end-to-end governance and data solutions that align with your strategic objectives, regulatory environment, and operational reality.</p>
+  <h2>What We Do</h2>
   <div class="services-grid">
     <a href="healthcare.html#consultancy" class="service-card">
-      <div class="service-num">01</div>
       <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
       <h3>Governance & Assurance</h3>
-      <p>Strengthen board oversight, accountability, and assurance visibility.</p>
+      <p>Board assurance reviews that test whether what your board is told matches what is happening in practice.</p>
       <span class="service-link">Explore consultancy &amp; advisory &rarr;</span>
     </a>
     <a href="healthcare.html#audits" class="service-card">
-      <div class="service-num">02</div>
       <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
       <h3>Risk & Compliance</h3>
-      <p>Achieve regulatory readiness and embed sustainable compliance systems.</p>
+      <p>Audits and gap analyses against the NSQHS Standards and the Strengthened Aged Care Quality Standards, and support through reassessment.</p>
       <span class="service-link">See audits &amp; compliance readiness &rarr;</span>
     </a>
     <a href="reporting-dashboards.html" class="service-card">
-      <div class="service-num">03</div>
       <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 4-8"/></svg>
       <h3>Data & Intelligence</h3>
-      <p>Turn fragmented data into board-level insight and decision confidence.</p>
+      <p>Power BI dashboards that bring incident, quality, risk and workforce data into one report your leaders can act on.</p>
       <span class="service-link">Explore custom Power BI dashboards &rarr;</span>
     </a>
     <a href="ai-technology.html" class="service-card">
-      <div class="service-num">04</div>
       <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
       <h3>Technology & AI</h3>
-      <p>Govern digital transformation and AI adoption with risk-informed frameworks.</p>
+      <p>AI governance, vendor assessment and AI training, so new tools are checked before they reach your staff or residents.</p>
       <span class="service-link">Explore AI &amp; technology governance &rarr;</span>
     </a>
   </div>
 </section>
-
 
 <div class="section-divider"></div>
 
@@ -463,6 +435,10 @@
   </div>
 </div>
 
+
+
+
+
 <!-- COMING 2027: HG INTEL (light band) + THE ASSURANCE BRIEFING -->
 <style>
   #coming-2027 { background:linear-gradient(160deg,#FFFFFF 0%,#F7FBFE 60%,#EEF6FC 100%); padding:5rem clamp(1.5rem,5vw,4rem) 5.4rem; position:relative; overflow:hidden; text-align:center; }
@@ -507,7 +483,7 @@
 
 <section id="collaborate" class="fade-in">
   <div class="section-label">Collaborate With Us</div>
-  <h2>Follow our work &mdash; and let's build better governance together</h2>
+  <h2>Follow our work and let's build better governance together</h2>
   <p class="collab-intro">Governance insights, updates, and practical thinking across our channels.<br>Contact us at <a href="mailto:info@hg-au.com" style="color:var(--sky); text-decoration:none;">info@hg-au.com</a> or use the form below.</p>
   <div class="collab-socials">
     <a href="https://www.linkedin.com/company/hg-au/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 11.01-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a>
@@ -535,7 +511,7 @@
 </section>
 
 <div class="cta-band">
-  <h2>Bring clarity and assurance to your clinical and corporate governance</h2>
+  <h2>Planning an audit, a review or a new board report? Let's talk.</h2>
   <div class="contact-wrapper">
     <button class="btn-dark" onclick="this.nextElementSibling.classList.toggle('open')">Get in Touch</button>
     <div class="contact-popup">
@@ -559,7 +535,7 @@
   <div class="footer-inner">
     <div class="footer-brand">
       <a href="/" class="footer-logo" style="text-decoration:none;"><img src="logo-hg-trimmed.png" alt="Holistic Governance" width="351" height="524"><span class="logo-name">Holistic <span>Governance</span></span></a>
-      <p class="footer-tagline">Improving clarity and confidence in governance through knowledge, data, and technology.</p>
+      <p class="footer-tagline">Governance, audit and reporting support for health care and other regulated organisations.</p>
     </div>
     <div class="footer-col">
       <h4>Navigate</h4>
@@ -590,6 +566,10 @@
       <div class="footer-contact-item">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 11.01-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
         <a href="https://www.linkedin.com/company/hg-au/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="footer-contact-item">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.62c-3.15 0-3.52.01-4.76.07-.9.04-1.39.19-1.71.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.13.32-.28.81-.32 1.71-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.04.9.19 1.39.32 1.71.17.43.37.74.69 1.06.32.32.63.52 1.06.69.32.13.81.28 1.71.32 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c.9-.04 1.39-.19 1.71-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.13-.32.28-.81.32-1.71.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.04-.9-.19-1.39-.32-1.71-.17-.43-.37-.74-.69-1.06-.32-.32-.63-.52-1.06-.69-.32-.13-.81-.28-1.71-.32-1.24-.06-1.61-.07-4.76-.07zm0 2.76a5.3 5.3 0 110 10.6 5.3 5.3 0 010-10.6zm0 1.62a3.68 3.68 0 100 7.36 3.68 3.68 0 000-7.36zm5.5-1.86a1.24 1.24 0 110 2.48 1.24 1.24 0 010-2.48z"/></svg>
+        <a href="https://www.instagram.com/holisticgovernance/" target="_blank" rel="noopener">Instagram</a>
       </div>
     </div>
     <div class="footer-col">
