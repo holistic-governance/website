@@ -53,7 +53,9 @@
     /* Blue variant: features about Naomi, as opposed to pieces she wrote */
     .press-card.is-feature { border-color: var(--sky); }
     .press-card.is-feature:hover { box-shadow: 0 0 0 1px var(--sky); }
-    .press-card.is-feature .press-cover { background: var(--sky-pale); }
+    .press-card.is-feature .press-cover { background: transparent; }
+    .press-card.is-feature .press-cover img { inset: 0.9rem; width: calc(100% - 1.8rem); height: calc(100% - 1.8rem); border-radius: 2px; }
+    .press-card.is-feature .press-outlet-chip { left: 1.6rem; bottom: 1.6rem; }
     .press-card.is-feature .press-outlet-chip { border-color: rgba(56,189,248,0.5); }
     /* Outlet chip in Innovation Victoria's orange (approximate, matched by eye to their LinkedIn logo) */
     .press-outlet-chip.chip-iv { background: #f26b3d; border-color: #f26b3d; color: #ffffff; font-family: 'DM Sans', sans-serif; font-style: normal; font-weight: 500; font-size: 0.85rem; letter-spacing: 0.01em; }
