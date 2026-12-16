@@ -50,6 +50,13 @@
     .press-desc { font-size: 0.9rem; color: var(--text-mid); line-height: 1.7; margin: 0 0 0.8rem; }
     .press-date { font-size: 0.78rem; color: var(--text-light); margin-bottom: 0.9rem; }
     .press-go { font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); border-bottom: 1px solid rgba(52,211,153,0.5); padding-bottom: 2px; }
+    /* Blue variant: features about Naomi, as opposed to pieces she wrote */
+    .press-card.is-feature { border-color: var(--sky); }
+    .press-card.is-feature:hover { box-shadow: 0 0 0 1px var(--sky); }
+    .press-card.is-feature .press-cover { background: var(--sky-pale); }
+    .press-card.is-feature .press-outlet-chip { border-color: rgba(56,189,248,0.5); }
+    .press-card.is-feature .press-kicker { color: var(--sky); }
+    .press-card.is-feature .press-go { color: var(--sky); border-bottom-color: rgba(56,189,248,0.5); }
 
     /* ARTICLE CARDS */
     .article-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 1.25rem; }
@@ -234,6 +241,19 @@
     <div id="press" style="margin-bottom:3.5rem;">
       <div class="section-label">In The Press</div>
       <div class="press-list">
+        <a class="press-card is-feature" href="https://www.innovationvictoria.com/stories/news-and-media/wrapping-up-the-inaugural-basecamp-ascent-cohort" target="_blank" rel="noopener">
+          <div class="press-cover">
+            <img src="https://assets.innovationvictoria.com/assets/_1200x630_crop_center-center_82_none/BasecampAscentScreenshot-Edited.png?mtime=1797303509" alt="" loading="lazy">
+            <span class="press-outlet-chip">Innovation Victoria</span>
+          </div>
+          <div class="press-body">
+            <div class="press-kicker">Featured &middot; Naomi Alefelder &middot; Basecamp: Ascent</div>
+            <h3>Wrapping up the inaugural Basecamp: Ascent cohort</h3>
+            <p class="press-desc">Naomi was one of 32 Victorian founders and leaders in Innovation Victoria&rsquo;s first Basecamp: Ascent cohort, a four-week program on building and growing teams. &ldquo;Sharing real-world insights, challenging our approaches and testing our ideas was extremely valuable.&rdquo;</p>
+            <div class="press-date">16 December 2026</div>
+            <span class="press-go">Read at innovationvictoria.com &#8599;</span>
+          </div>
+        </a>
         <a class="press-card" href="https://www.pulseit.news/australian-digital-health/opinion-software-in-your-service-is-already-making-decisions-about-patients-in-december-youll-have-to-disclose-which-ones/" target="_blank" rel="noopener">
           <div class="press-cover">
             <img src="https://www.pulseit.news/wp-content/uploads/2026/11/iStock-2178194155.jpg" alt="" loading="lazy">
